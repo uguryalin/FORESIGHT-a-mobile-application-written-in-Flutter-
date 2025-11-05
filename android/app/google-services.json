@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "470245909781",
+    "project_id": "foresight-app-dc209",
+    "storage_bucket": "foresight-app-dc209.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:470245909781:android:9d4a45164bec92f190f51c",
+        "android_client_info": {
+          "package_name": "com.example.foresight_weather"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBxCwvX5buMsYq_fvbKTHH4jpVhIkKsSaU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
