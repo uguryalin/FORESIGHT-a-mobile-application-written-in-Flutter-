@@ -46,5 +46,21 @@ ForeSight is a modern, cross-platform mobile weather application built using Flu
 
 ### Run the App
 
+### 📦 Building an APK (Android)
+To create a release-ready APK file:
+
+Bash
+
+flutter build apk --release
+The final file will be located at build/app/outputs/flutter-apk/app-release.apk.
+
+### 📞 Contact
+Developed by Uğur Yalın.
+
+Email: yalinugur00@gmail.com
+
+GitHub: https://github.com/uguryalin
+
+LinkedIn: Uğur Yalın Profile
 ```bash
 flutter run
